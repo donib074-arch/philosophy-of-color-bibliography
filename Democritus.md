@@ -1,0 +1,45 @@
+# Democritus
+
+## References
+
+Baldes, R. W. (1975). Democritus on visual perception: Two theories or one? *Phronesis*, 20(2), 93–105.
+
+Baldes, R. W. (1978). Democritus on the nature and perception of "black" and "white." *Phronesis*, 23(2), 87–100.
+
+Barnes, J. (1982). *The Presocratic philosophers* (Rev. ed.). London, England: Routledge & Kegan Paul.
+
+Berryman, S. (2022). Ancient atomism. In E. N. Zalta & U. Nodelman (Eds.), *The Stanford encyclopedia of philosophy* (Winter 2022 ed.). Stanford University. Retrieved from https://plato.stanford.edu/archives/win2022/entries/atomism-ancient/
+
+Berryman, S. (2023). Democritus. In E. N. Zalta & U. Nodelman (Eds.), *The Stanford encyclopedia of philosophy* (Spring 2023 ed.). Stanford University. Retrieved from https://plato.stanford.edu/archives/spr2023/entries/democritus/
+
+Curd, P. K. (2001). Why Democritus was not a skeptic. In A. Preus (Ed.), *Before Plato: Essays in ancient Greek philosophy VI* (pp. 149–169). Albany, NY: SUNY Press.
+
+English, R. B. (1915). Democritus' theory of sense perception. *Transactions and Proceedings of the American Philological Association*, 46, 217–227.
+
+Furley, D. (1993). Democritus and Epicurus on sensible qualities. In J. Brunschwig & M. C. Nussbaum (Eds.), *Passions and perceptions: Studies in Hellenistic philosophy of mind* (pp. 72–94). Cambridge, England: Cambridge University Press.
+
+Guthrie, W. K. C. (1965). *A history of Greek philosophy: Vol. 2. The Presocratic tradition from Parmenides to Democritus* (p. 502). Cambridge, England: Cambridge University Press.
+
+Guthrie, W. K. C. (1969). *A history of Greek philosophy: Vol. 3. The sophists and Socrates* (Chap. 4). Cambridge, England: Cambridge University Press.
+
+Hahm, D. E. (1978). Early Hellenistic theories of vision and the perception of color. In R. Machamer & R. Turnbull (Eds.), *Studies in perception: Interrelations in the history of philosophy and science* (pp. 60–95). Columbus, OH: Ohio State University Press.
+
+Kahn, C. H. (1981). The origins of social contract theory. In G. B. Kerferd (Ed.), *The sophists and their legacy* (Hermes Einzelschriften 44, pp. 92–108). Wiesbaden, Germany: Franz Steiner Verlag.
+
+Lee, M.-K. (2011). The distinction between primary and secondary qualities in ancient Greek philosophy. In L. Nolan (Ed.), *Primary and secondary qualities: The historical and ongoing debate* (pp. 15–40). Oxford, England: Oxford University Press.
+
+Machamer, P., & Turnbull, R. (Eds.). (1978). *Studies in perception: Interrelations in the history of philosophy and science*. Columbus, OH: Ohio State University Press.
+
+O'Keefe, T. (1997). The ontological status of sensible qualities for Democritus and Epicurus. *Ancient Philosophy*, 17, 119–134.
+
+Osborne, H. (1968). Colour concepts of the ancient Greeks. *British Journal of Aesthetics*, 8(1), 40–51.
+
+Pasnau, R. (2007). Democritus and secondary qualities. *Archiv für Geschichte der Philosophie*, 89(1), 99–121.
+
+Siegel, R. E. (1959). Theories of vision and color perception of Empedocles and Democritus: Some similarities to the modern approach. *Bulletin of the History of Medicine*, 33, 145–160.
+
+Sedley, D. (1988). Epicurean anti-reductionism. In J. Barnes & M. Mignucci (Eds.), *Matter and metaphysics* (pp. 295–327). Naples, Italy: Bibliopolis.
+
+Taylor, C. C. W. (1999). The atomists. In A. A. Long (Ed.), *The Cambridge companion to early Greek philosophy* (pp. 181–204). Cambridge, England: Cambridge University Press.
+
+Taylor, C. C. W. (2007). Nomos and phusis in Democritus and Plato. *Social Philosophy and Policy*, 24(1), 1–20.
