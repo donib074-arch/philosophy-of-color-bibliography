@@ -1,3 +1,3 @@
-[back to Democratus](Democratus)
+[Back to Democratus](Democratus)
 
 Baldes counters the standard reading, that Democritus has both an intramission and extramission theory of perception. Instead, he argues that Democritus has only an intramission account of perception, in which the ‘ideas’ of objects approach the eye. In the same way as in later papers, Baldes considers Democritus as arguing for a mechanically specifiable supervenience of sensible properties on physical objects, expressed in terms of an interaction between the ‘ideas’ of objects that arrive via the reflection of light to the eye. His main contention, in this paper, is simply to argue that the physical interaction in no way implies extramission: the modification the subject performs upon the sensible in order to perceive it need not take place ‘outside the eye.’
