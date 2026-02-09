@@ -1,1 +1,1 @@
-Barnes, J. (1982). The Presocratic philosophers (Rev. ed.). London, England: Routledge & Kegan Paul.](https://github.com/logicguynyc-source/philosophy-of-color-bibliography/wiki/Barnes-1982-Presocratic-Philosophers)
+Barnes, J. (1982). The Presocratic philosophers (Rev. ed.). London, England: Routledge & Kegan Paul.
