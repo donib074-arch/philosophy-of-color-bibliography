@@ -1,1 +1,1 @@
-[back to Democritus](Democritus)
+[Back to Democritus](Democritus)
