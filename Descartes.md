@@ -2,7 +2,7 @@
 
 ## References
 
-- [Alanen, L. (1994). Sensory ideas, objective reality and material falsity. In J. Cottingham (Ed.), *Reason, will and sensation: Studies in Descartes's metaphysics* (pp. 229–250). Clarendon Press.][→](Alanen, L. (1994). Sensory ideas, objective reality and material falsity. In J. Cottingham (Ed.), Reason, will and sensation: Studies in Descartes's metaphysics (pp. 229–250). Clarendon Press.) 
+- [Alanen, L. (1994). Sensory ideas, objective reality and material falsity. In J. Cottingham (Ed.), *Reason, will and sensation: Studies in Descartes's metaphysics* (pp. 229–250). Clarendon Press.](Alanen, L. (1994). Sensory ideas, objective reality and material falsity. In J. Cottingham (Ed.), Reason, will and sensation: Studies in Descartes's metaphysics (pp. 229–250). Clarendon Press.) [→](Sensory ideas, objective reality and material falsity)
 
 - [Allen, K. (2008). Mechanism, resemblance and secondary qualities: From Descartes to Locke. *British Journal for the History of Philosophy*, 16(2), 273–291.](Allen, K. (2008). Mechanism, resemblance and secondary qualities: From Descartes to Locke. British Journal for the History of Philosophy, 16(2), 273–291.)
 
