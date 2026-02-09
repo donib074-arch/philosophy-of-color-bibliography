@@ -149,5 +149,3 @@
 - [Witt, C. (1992). Dialectic, motion, and perception: De Anima Book 1. In M. C. Nussbaum & A. O. Rorty (Eds.), *Essays on Aristotle's De Anima* (pp. 27–56). Clarendon Press.](Witt-1992)
 
 - [Woolf, R. (1999). The coloration of Aristotelian eye-jelly: A note on On Dreams 459b–460a. *Journal of the History of Philosophy*, 37(3), 385–391.](Woolf-1999)
-
-[Back to Aristotle](Aristotle)
