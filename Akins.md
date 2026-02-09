@@ -2,6 +2,7 @@
 
 ## References
 
+
 - [Akins, K. (1996). Of sensory systems and the "aboutness" of mental states. *The Journal of Philosophy*, 93(7), 337–372.](Aristotle-Akins-1996)
 
 - [Akins, K. (2013). Black and white and colour. In R. Brown (Ed.), *Consciousness inside and out: Phenomenology, neuroscience, and the nature of experience* (pp. 173–223). Springer.](Aristotle-Akins-2013)
