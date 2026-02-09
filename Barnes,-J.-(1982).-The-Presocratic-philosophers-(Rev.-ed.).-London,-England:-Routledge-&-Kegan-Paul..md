@@ -1,1 +1,0 @@
-Barnes, J. (1982). The Presocratic philosophers (Rev. ed.). London, England: Routledge & Kegan Paul.
