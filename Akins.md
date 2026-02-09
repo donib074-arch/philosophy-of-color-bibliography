@@ -15,5 +15,3 @@
 - [Akins, K., Hahn, M., & Matthen, M. (2015). Colour perception. In M. Matthen (Ed.), *The Oxford handbook of philosophy of perception* (pp. 423–440). Oxford University Press.](Akins-Hahn-Matthen-2015)
 
 - [Watson, M. R., Akins, K. A., Spiker, C., Crawford, L., & Enns, J. T. (2014). Synesthesia and learning: a critical review and novel theory. *Frontiers in Human Neuroscience*, 8, 98.](Watson-Akins-et-al-2014)
-
-[Back to Akins](Akins)
