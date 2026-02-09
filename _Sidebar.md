@@ -1,3 +1,4 @@
+- [Home](Home)
 - [Akins](Akins)
 - [Aristotle](Aristotle)
 - [Art](Art)
